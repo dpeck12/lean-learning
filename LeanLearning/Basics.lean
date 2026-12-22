@@ -14,4 +14,4 @@ def sumTo : Nat → Nat
 
 #eval sumTo 10           -- 55
 
-/-- Exercise: define `factorial` and check `#eval factorial 5 = 120`. -/
+-- Exercise: define `factorial` below and check `#eval factorial 5` gives 120.
