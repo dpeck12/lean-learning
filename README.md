@@ -2,16 +2,23 @@
 
 Notes and exercises while learning [Lean 4](https://lean-lang.org).
 
-## Setup (Windows)
+## Setup (Windows via WSL, recommended)
 
-1. Install elan (the Lean version manager): https://lean-lang.org/install/
-2. Install the **lean4** VS Code extension.
-3. Open this folder in VS Code and open any `.lean` file. The infoview shows goals and `#eval` output.
+The native Windows install can fail on file locks from antivirus, so use WSL (Ubuntu).
+
+1. In Ubuntu, install elan (the Lean version manager):
+   `curl -sSfL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain stable`
+2. `git clone https://github.com/dpeck12/lean-learning ~/lean-learning` (keep it in the Linux home, not `/mnt/c`).
+3. In VS Code install the **WSL** extension, run `code ~/lean-learning` from Ubuntu, then install **Lean 4** (leanprover) inside the WSL window.
 
 ```
+. ~/.elan/env       # if lake isn't on PATH
 lake build          # compile
 lake exe lean_learning
 ```
+
+Open any `.lean` file in VS Code: the infoview shows goals and `#eval` output.
+The two `sorry` warnings are the exercises in `Proofs.lean`.
 
 ## Layout
 
