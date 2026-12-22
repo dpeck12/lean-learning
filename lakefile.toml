@@ -1,0 +1,9 @@
+name = "lean_learning"
+defaultTargets = ["lean_learning"]
+
+[[lean_lib]]
+name = "LeanLearning"
+
+[[lean_exe]]
+name = "lean_learning"
+root = "Main"
